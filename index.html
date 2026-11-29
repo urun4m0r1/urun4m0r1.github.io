@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>Rekorn</title>
+  <script>
+    const { href, origin } = window.location;
+    window.location.replace("https://rekorn.com" + href.slice(origin.length));
+  </script>
+</head>
+<body>
+  <p><a href="https://rekorn.com/">rekorn.com으로 이동</a></p>
+</body>
+</html>
